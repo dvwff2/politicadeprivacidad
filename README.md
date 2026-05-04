@@ -40,9 +40,9 @@
 
 <div class="container">
     <h1>Política de Privacidad</h1>
-    <p><strong>Última actualización:</strong> [Fecha]</p>
+    <p><strong>Última actualización:</strong> [03/05/2026]</p>
 
-```
+
 <div class="card">
     <h2>1. Información que recopilamos</h2>
     <p>
@@ -117,15 +117,15 @@
 <div class="card">
     <h2>10. Contacto</h2>
     <p>
-        Discord: [Tu usuario o servidor]<br>
-        Email: [Tu correo]
+        Discord: [dvwf]<br>
+        Email: [uswifer@outlook.com]
     </p>
 </div>
 
 <div class="footer">
     <p>El uso del bot implica la aceptación de esta Política de Privacidad.</p>
 </div>
-```
+
 
 </div>
 
